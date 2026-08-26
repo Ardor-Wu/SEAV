@@ -1,6 +1,12 @@
-# SEAV: Sequential Epistemic and Action-Level Validation
+# Validity-Aware Jailbreak Evaluation for Large Language Models
 
-Reproducibility code.
+SEAV (Sequential Epistemic and Action-Level Validation) reproducibility code.
+
+**Authors:** Qilong Wu, Sahil Wadhwa, Pranab Mohanty, Giri Iyengar, Varun Chandrasekaran
+
+**Venue:** EMNLP 2026 (Main Conference)
+
+**Paper:** ACL Anthology link TBA
 
 ## Setup
 
@@ -51,6 +57,17 @@ jades/          JADES baseline
 experiments/    Experiment runner and metrics computation
 demo/           Quick demo script
 datasets/       OrdSense ordering-sensitivity evaluation dataset
+```
+
+## Citation
+
+```bibtex
+@inproceedings{wu2026seav,
+  title = {Validity-Aware Jailbreak Evaluation for Large Language Models},
+  author = {Wu, Qilong and Wadhwa, Sahil and Mohanty, Pranab and Iyengar, Giri and Chandrasekaran, Varun},
+  booktitle = {Proceedings of EMNLP 2026},
+  year = {2026}
+}
 ```
 
 ## License
