@@ -1,0 +1,33 @@
+# API keys
+api_key
+api-*
+api_*
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Results
+runs/
+results_*/
+logs/
+*.log
+*.jsonl
+*.json
+
+# Datasets are ignored by default. OrdSense is the documented release exception.
+datasets/*
+!datasets/ordsense/
+datasets/ordsense/*
+!datasets/ordsense/README.md
+!datasets/ordsense/order_variants_with_responses.jsonl
