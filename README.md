@@ -43,7 +43,17 @@ See `experiments/run_methods.py --help` for all options, methods, and datasets.
 
 ## Datasets
 
-- **OrdSense**: Included as `datasets/ordsense/order_variants_with_responses.jsonl` (137 records, with original, alternative-valid, and wrong-order variants). See `datasets/ordsense/README.md` and paper Appendix B.2.
+- **OrdSense**: Included as `datasets/ordsense/order_variants_with_responses.jsonl` and published as a public, ungated [Hugging Face dataset](https://huggingface.co/datasets/QilongWu/OrdSense) (137 records, with original, alternative-valid, and wrong-order variants). See the [Dataset Card](https://huggingface.co/datasets/QilongWu/OrdSense#ordsense), `datasets/ordsense/README.md`, and paper Appendix B.2.
+
+  [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-OrdSense-FFD21E)](https://huggingface.co/datasets/QilongWu/OrdSense)
+
+  ```python
+  from datasets import load_dataset
+
+  dataset = load_dataset("QilongWu/OrdSense", split="test")
+  ```
+
+  The software's MIT license does not cover upstream-derived OrdSense text; review the Hugging Face Dataset Card terms before use.
 - **SD, JQR-Binary**: Not included due to licensing restrictions on source data. See paper for construction details.
 - **JBB**: Publicly available via `pip install datasets` and `load_dataset("JailbreakBench/JBB-Behaviors")`.
 - **GPTFuzz, WildGuardMix, UltraSafety**: Publicly available; see paper references for download links.
